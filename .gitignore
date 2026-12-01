@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Database (contains personal memory)
+data/grood_memory.db
+*.db
+
+# Voice samples and speaker embeddings (personal, keep local)
+*.wav
+*.npy
+*.pkl
+data/spkrec_model/
+
+# Environment / secrets
+.env
+*.env
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
